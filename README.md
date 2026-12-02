@@ -9,7 +9,7 @@ One Beyond Studio Template Rendering is a set of .NET libraries that can be used
 
 ### Supported .NET version:
 
-10.0
+11.0
 
 ### Contributing
 
